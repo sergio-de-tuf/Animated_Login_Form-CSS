@@ -12,7 +12,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: #000;
+    background: linear-gradient(110deg, rgb(15, 13, 13), #420d0d, rgb(126, 95, 18));
     width: 100%;
     overflow: hidden;
 }
